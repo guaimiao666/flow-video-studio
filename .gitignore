@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+video-projects/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+.env
